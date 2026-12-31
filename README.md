@@ -1,7 +1,7 @@
 # Module-End_2-Assignment-Power-BI
 Dataset: SalesData_1000Rows_WithIssues_copy.csv
 
-Data Cleaning and Loading:   Import the sales dataset into Power Query, Check the columns and data types and handle missing values based on the column.[ Only 2 order dates are missing so removed those rows ,in the column "Customer Name" and "Region" replaced null with 'unknown customer' and 'Unknown Region', filled blank product values with the top product of its respective category using a conditional column ,since the other columns "Quantity","UnitPrice","Sales","Cost","Profit" are connected missing values are calculated using formula.]
+Data Cleaning and Loading:   Import the sales dataset into Power Query, Check the columns and data types and handle missing values based on the column.[ Only 2 order dates are missing so removed those rows ,in the column "Customer Name" ,null is replaced with 'unknown customer', filled blank region by taking mode,filled blank product values with the top product of its respective category using a conditional column ,since the other columns "Quantity", "UnitPrice" , "Sales" ,"Cost","Profit" are connected missing values are calculated using formula.]
  Removed duplicate rows and Standardized the OrderDate column to a consistent date format.
  Load the cleaned dataset.
 
